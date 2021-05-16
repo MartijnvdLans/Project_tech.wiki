@@ -10,7 +10,7 @@ FOTO
 
 FOTO
 
-![swipe left/swipe right](https://cdn.newswire.com/files/x/5c/01/4b8b1e3b5ce353178e2065db071b.png)
+<img ALT="swipe left/swipe right" src="https://cdn.newswire.com/files/x/5c/01/4b8b1e3b5ce353178e2065db071b.png" width="300px">
 
 Tegenwoordig is een matching app zoals deze niet compleet zonder het swipen. Daarom wil ik er voor zorgen dat je je matches naar links en rechts kunt swipen! Links: geen match. Recht: It's a match!
 
