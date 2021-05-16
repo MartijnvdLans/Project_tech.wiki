@@ -8,3 +8,5 @@
 ## Front-End
 * [Codeplan](https://github.com/MartijnvdLans/Project_tech/wiki/Week-2:-Codeplan)
 * [Progressive Enhancement](https://github.com/MartijnvdLans/Project_tech/wiki/Week-1:-Desk-research-Progressive-Enhancecment)
+* Scope
+* Context
