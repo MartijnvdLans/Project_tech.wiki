@@ -5,6 +5,7 @@
 ## Git Strategies
 
 **commit**
+
 Mijn doel is om iedere keer wanneer ik iets nieuws doe en toevoeg dat ik de veranderingen naar git commit. Zo zorg ik er voor dat ik constant bezig met met het committen van mijn veranderingen en vergeet ik het niet op te slaan.
 
 De stappen die ik neem:
