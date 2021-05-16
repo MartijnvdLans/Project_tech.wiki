@@ -13,7 +13,7 @@
 
 ## Configuration
 * [Version Control](https://github.com/MartijnvdLans/Project_tech/wiki/Version-Control)
-* [Text Editor](https://github.com/MartijnvdLans/Project_tech/wiki/)
+* [Text Editor](https://github.com/MartijnvdLans/Project_tech/wiki/Text-Editor)
 * Command Line
 * Coding standards
 * Linters
