@@ -16,3 +16,8 @@ De stappen die ik neem:
 `git commit -m "wat ik heb veranderd/toegevoegd"` om mezelf later nog te kunnen herrinderen wat ik heb veranderd en waar ik nu sta.
 
 `git push` om alle veranderingen naar GitHub door te sturen.
+
+
+**Branches**
+
+Omdat ik nu nog alleen werk lijkt het mij niet nodig om gebruik te maken van branches. Daarom kies ik er ook voor zonder branches te werken nu.
