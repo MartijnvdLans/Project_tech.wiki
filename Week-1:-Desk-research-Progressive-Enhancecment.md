@@ -8,3 +8,7 @@ De fot hierboven laat mooi zien hoe Progressive Enhancement werkt. Om te beginne
 ## Progressive Enhancement in mijn code
 
 FOTO
+
+### Bronnenlijst
+
+Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
