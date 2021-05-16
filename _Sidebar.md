@@ -10,3 +10,11 @@
 * [Progressive Enhancement](https://github.com/MartijnvdLans/Project_tech/wiki/Week-1:-Desk-research-Progressive-Enhancecment)
 * Scope
 * Context
+
+## Configuration
+* [Version Control](https://github.com/MartijnvdLans/Project_tech/wiki/Version-Control)
+* Text Editor
+* Command Line
+* Coding standards
+* Linters
+* Deployment
