@@ -3,7 +3,7 @@
 * [Jobstories](https://github.com/MartijnvdLans/Project_tech/wiki/Jobstories)
 * [Requirements](https://github.com/MartijnvdLans/Project_tech/wiki/Requirements)
 * [Interface](https://github.com/MartijnvdLans/Project_tech/wiki/interface)
-* [Design & Styling](https://github.com/MartijnvdLans/Project_tech/wiki/interface)
+* [Design & Styling](https://github.com/MartijnvdLans/Project_tech/wiki/Design-&-Styling)
 
 ## Front-End
 * [Codeplan](https://github.com/MartijnvdLans/Project_tech/wiki/Week-2:-Codeplan)
