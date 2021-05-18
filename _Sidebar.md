@@ -16,10 +16,10 @@
 ## Configuration
 * [Version Control](https://github.com/MartijnvdLans/Project_tech/wiki/Version-Control)
 * [Text Editor](https://github.com/MartijnvdLans/Project_tech/wiki/Text-Editor)
-* Command Line
-* Coding standards
-* Linters
-* Deployment
+* [Command Line](https://github.com/MartijnvdLans/Project_tech/wiki/Command-line)
+* [Coding standards](https://github.com/MartijnvdLans/Project_tech/wiki/Coding-Standards)
+* [Linters](https://github.com/MartijnvdLans/Project_tech/wiki/Linters)
+* [Deployment](https://github.com/MartijnvdLans/Project_tech/wiki/Deployment)
 
 ## Server-side
 * Templating Engine
