@@ -30,6 +30,6 @@
 * Component
 
 ## Meta
-* Feedback
-* Progress
-* Resources
+* [Feedback](https://github.com/MartijnvdLans/Project_tech/wiki/Feedback)
+* [Progress](https://github.com/MartijnvdLans/Project_tech/wiki/Progress)
+* [Resources](https://github.com/MartijnvdLans/Project_tech/wiki/Resources)
