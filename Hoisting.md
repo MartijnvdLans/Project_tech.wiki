@@ -49,3 +49,7 @@ num = 6; // Initialization
 ```
 
 `let` en `const` worden ook niet gehoised.
+
+## Bronnen
+
+Hoisting - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2021, 28 april). Developer.Mozilla.Org. https://developer.mozilla.org/en-US/docs/Glossary/Hoisting?retiredLocale=nl
