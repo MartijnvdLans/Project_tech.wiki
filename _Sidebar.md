@@ -10,8 +10,8 @@
 * [Progressive Enhancement](https://github.com/MartijnvdLans/Project_tech/wiki/Week-1:-Desk-research-Progressive-Enhancecment)
 * [Scope](https://github.com/MartijnvdLans/Project_tech/wiki/Scope)
 * [Context](https://github.com/MartijnvdLans/Project_tech/wiki/Context)
-* Hoisting
-* Closures
+* [Hoisting](https://github.com/MartijnvdLans/Project_tech/wiki/Hoisting)
+* [Closures](https://github.com/MartijnvdLans/Project_tech/wiki/Closures)
 
 ## Configuration
 * [Version Control](https://github.com/MartijnvdLans/Project_tech/wiki/Version-Control)
