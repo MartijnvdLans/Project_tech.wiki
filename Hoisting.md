@@ -16,6 +16,7 @@ Het resulaat is: "Jij en Jessica zijn gematched!"
 ```
 
 Maar wat gebeurd er als je het andersom doet?
+
 ```
 matchNaam("Jessica");
 
@@ -26,6 +27,7 @@ function matchNaam(name) {
 /*
 Het resulaat is: "Jij en Jessica zijn gematched!"
 */
+```
 
 Ondanks dat we de functie eerst oproepen werkt de code nogsteeds! Dit komt door hoe context in JavaScript werkt!
 
