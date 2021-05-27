@@ -22,8 +22,8 @@
 * [Deployment](https://github.com/MartijnvdLans/Project_tech/wiki/Deployment)
 
 ## Server-side
-* Templating Engine
-* Data Structure
+* [Templating Engine](https://github.com/MartijnvdLans/Project_tech/wiki/Templating-Engine)
+* [Data Structure](https://github.com/MartijnvdLans/Project_tech/wiki/Data-Structure)
 
 ## Client-side
 * JavaScript Concepts
