@@ -1,0 +1,5 @@
+## Wat is een Template Engine?
+Een template engine is een manier op templates te maken. Met een template engine kun je dus ook makkelijk en snel goede templates schrijven. Vaak gebruiken we een template engine in combinatie met NODE omdat je zo makkelijk je front-end kan genereren op basis van je back-end code.
+
+## Onderzoek
+Voor de mijn feature heb ik verschillende template engines onderzocht, maar heb ik vooral gekeken naar EJS en PUG. Wat mij voornamelijk opviel was dat de voorbeelden in de les vooral met EJS werden gedaan en ook veel mensen daardoor EJS kiezen. Dit is ook waarom ik EJS heb gekozen als mijn templating enige. Dit is mijn eerste ervaring met Back-End en vind dit blok dan ook behoorlijk lastig, omdat naar mijn idee veel afhangt van de Back-End. Daarom leek EJS mij een goede templating Engine, omdat dit veel op HTML lijkt en wanneer ik er niet uit kom bij mensen kan aankloppen voor hulp.
