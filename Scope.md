@@ -4,7 +4,7 @@ In JavaScript kun je 2 soorten Scope gebruiken. Global Scope and Local Scope. Va
 ### Global Scope
 Wanneer je begint met schrijven in een JavaScript bestand begin je dus eigenlijk meteen met Global scope te schrijven. Er is maar **één** Global Scope.
 
-```
+```js
 var naam = 'Martijn';
 
 console.log(naam); // logs 'Martijn'
@@ -21,7 +21,7 @@ Je ziet dus in dit geval dat je de var die je in de Global Scope hebt geschreven
 ### Local Scope
 Variabelen in een functie zijn variablen in een **Local Scope**. Dit betekend dus dat de variabel alleen in deze local scope gebruikt kan worden!
 
-```
+```js
 // Global Scope
 
 function randomFunctie() {
