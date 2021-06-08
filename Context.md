@@ -1,5 +1,19 @@
 ## Wat is Context?
-leg context ff uit
+Context wordt vaak verward met Scope, maar het zijn toch twee verschillende termen. Scope is function-based terwijl Context Object-Oriented is. dit houdt in dat het een waarde is van een object die binnen iets wordt uitgevoerd. Met `this` wijzen we een code toe aan een object.
+
+Een voorbeeld van context volgt:
+
+```js
+let horse = {
+ sound: ‘Neigh’
+ talk: function() {
+ console.log(this.sound)
+ }
+}
+horse.talk()
+```
+
+hierboven wordt de `talk()` function aangeroepen die in een object staat. Omdat de console.log in de context van het object `horse` staat roep je met `this` het object aan. In dit geval kun je dan dus ook zien dat `this.sound` hetzelfde is als `horse.sound`. In zo een simple code maakt het natuurlijk niet uit welke van de 2 je gebruikt om het aan te roepen, maar zodra je gecompliceerde stukken code gaat schrijven komt het voor dat stukken code worden overschreven door andere stukken code.
 
 ## CAB
 Nu dat we het patroon van `this` hebben besproken kunnen we we het hebben over CAB. Er zijn een paar pre-defined methodes die het gedrag van `this` kunnen veranderen. CAB is een afkorting voor:
