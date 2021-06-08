@@ -2,7 +2,7 @@ Voordat ik de app daadwerkelijk in elkaar ga zetten met HTML en CSS heb ik voor 
 
 ## Breakdown
 
-![breakdown](blob:https://imgur.com/a063379c-6ebc-4f5c-b8b4-a3395232c672)
+![breakdown](https://i.imgur.com/MFvOI6J.jpg)
 
 Ik heb ervoor gekozen om de breakdown op papier te zetten zodat ik toch merk dat ik het lastig vind dit in XD of andere programma's te doen zonder dat ik een referentie heb. In de breakdown zie je naast de html elementen hoe de CSS ongeveer zal komen te staan.
 
