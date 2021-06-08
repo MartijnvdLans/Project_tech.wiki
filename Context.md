@@ -50,6 +50,7 @@ sayName.apply(languages)
 ## Bind
 Het verschil tussen call/apply en bind is dat bind een nieuwe functie returned die we later kunnen oproepen in plaats van de originele function aanroepen. 
 Je bind dus een function om deze later op te kunnen roepen.
+
 ![this in bound function](https://miro.medium.com/max/700/1*8y5z7-NMQEl5lT-N8t52YQ.png)
 
 ### Bronnenlijst
