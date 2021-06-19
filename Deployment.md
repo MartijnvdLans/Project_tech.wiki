@@ -1,4 +1,8 @@
-Software Deployment zijn alle activiteiten die een software systeem beschikbaar voor ons maken. Ik heb er voor gekozen om met Heroku te deployen.
+Software Deployment zijn alle activiteiten die een software systeem beschikbaar voor ons maken.
+
+## Verschillende Deployment Apps
+TEXT TOEVOEGEN
+
 
 ## Installatie van Heroku
 
