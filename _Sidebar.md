@@ -25,10 +25,6 @@
 * [Templating Engine](https://github.com/MartijnvdLans/Project_tech/wiki/Templating-Engine)
 * [Data Structure](https://github.com/MartijnvdLans/Project_tech/wiki/Data-Structure)
 
-## Client-side
-* JavaScript Concepts
-* Component
-
 ## Meta
 * [Feedback](https://github.com/MartijnvdLans/Project_tech/wiki/Feedback)
 * [Progress](https://github.com/MartijnvdLans/Project_tech/wiki/Progress)
