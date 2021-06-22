@@ -10,4 +10,4 @@ Om met een idee te komen voor een app heb ik een wordweb gemaakt om snel met ide
 NetMatch is een app waarbij je series die jij mogelijk leuk gaat vinden kunt liken op een leuke manier, net zoals bij Tinder en andere datingsapp door te swipen om series die je leuk vind. Op de home/explore scherm kun je series vinden met een beschrijving er van er bij! Zo kun je zien waar de serie over gaat en wat voor thema de cover er van je geeft.
 
 ## Target Audience
-Mensen die het leuk vinden om (met iemand anders) series te kijken
+Mensen die opzoek zijn naar nieuwe series om te kijken
