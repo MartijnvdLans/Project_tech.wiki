@@ -9,8 +9,9 @@ Er zijn meerdere deploment apps om te gebruiken bij bijvoorbeeld het deployen va
 | Kosten | Gratis(voor nu) | Kost een beetje |
 | Server Controle | Zelf managen met handleidingen | Managed |
 
-*laaS* - cloud-based service
-*PaaS* - software and hardware tools available on the Internet.
+**laaS** - cloud-based service
+
+**PaaS** - software and hardware tools available on the Internet.
 
 Volgens Back4App Blog, DigitalOcean vs Heroku kost Heroku meer geld dan DigitalOcean, maar in gebruik kan Heroku ook gratis. Zover ik zelf heb geprobeerd toen Heroku moeilijk deed bij mij, was er voor DigitalOcean geen gratis optie.
 
