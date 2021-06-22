@@ -7,6 +7,7 @@ Om het concept te realiseren heb ik een snelle wireframe in elkaar gezet van wel
 
 ![Me-fi interface](https://user-images.githubusercontent.com/74150653/118397538-c2677400-b654-11eb-8ae6-377c4c44e6c7.jpeg)
 
-## Hi-Fi interface
+## Oude Hi-Fi interface
+Voor de feedback van A1 had ik er voor gekozen om een app te maken waarbij je mensen kon liken die dezelfde series leuk vonden als jij.
 
 ![Hi-fi interface](https://user-images.githubusercontent.com/74150653/118397540-c398a100-b654-11eb-9b34-9f824ccf74f6.jpg)
