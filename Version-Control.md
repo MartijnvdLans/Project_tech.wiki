@@ -1,4 +1,8 @@
 ## Version Control
+Version Control is een systeem om veranderingen in je programma bij te houden en te managen. Version Control is enorm handig om versies van bijvoorbeeld je app bij te houden zodat je altijd nog terug kunt naar eerdere versies van je app, mocht er iets mis gaan. In Visual Studio Code kun je in combinatie met GIT enorm fijn je version control bijhouden.
+
+## GIT
+Via Git, zoals ik eerder benoemde, kun je heel makkelijk commits sturen naar je master/main branch. Deze veranderingen kun je een naam of een uitleg meegeven. Op deze manier kun je gemakkelijk werken met GitHub zonder ook bijvoorbeeld een paar minuten te wachten op de geuploade bestanden. Hoe ik te werk ga met GIT en de commits valt hier onder te lezen.
 
 ## Git Strategies
 
