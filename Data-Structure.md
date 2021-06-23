@@ -20,20 +20,24 @@ connectDB()
   })
 ```
 
-In deze datbase heb ik een clusters met verschillende collecties. één voor de shows die in de app staan en één voor matches die ontstaan uit de likes.
+In deze database bmaak ik gebruik van 2 collecties. De eerste collectie is een collectie met series en de informatie over deze series. Naast deze informatie krijgen all series ook een boolean mee genaamd 'beoordeeld' om er voor te zorgen dat deze niet nog een keer wordt laten zien in de lijst.
 
-Database voor de shows:
+Collection voor de shows:
 ```js
-"_id":      // objectID
-"name":     // string
-"year":     // number
-"lastEp"    // number(year) or string(doorlopend)
-"seizoenen" // number
-"foto":     // string
-"desc":     // string
+"_id":        // objectID
+"name":       // string
+"year":       // number
+"lastEp"      // number(year) or string(doorlopend)
+"seizoenen"   // number
+"foto":       // string
+"desc":       // string
+"Beoordeeld": // boolean
 ```
 
-Naast deze database moeten de matches in een lijst komen. Deze komen in het profiel van de gebruiker. Die code ziet er als volgt uit:
+De tweede collection is een simpele collection met he huidige gebruikersprofiel er in. In dit profiel komen de likes en de dislikes te staan, zodat deze later in de lijst kunnen worden opgehaald.
+
+Collection voor het profiel:
+
 ```js
 let profile = {
   naam: "Naam", // string
