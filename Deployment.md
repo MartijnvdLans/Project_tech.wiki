@@ -40,7 +40,7 @@ c/Program Files/heroku/bin/../client/bin/heroku.cmd: 1: syntax error near unexpe
 Dit heb ik uiteindelijk op kunnen lossen door ``curl https://cli-assets.heroku.com/install.sh | sh`` in de terminal te typen en visual code opnieuw op te starten.
 
 Link naar de app:
-[https://netmatch.herokuapp.com/](https://netmatch.herokuapp.com/)
+[https://netmatchapp.herokuapp.com/](https://netmatchapp.herokuapp.com/)
 
 ## Bronnen
 GeeksforGeeks. (2019, 2 juli). Coding Standards and Guidelines. https://www.geeksforgeeks.org/coding-standards-and-guidelines/#:%7E:text=A%20coding%20standard%20gives%20a,increases%20efficiency%20of%20the%20programmers.
