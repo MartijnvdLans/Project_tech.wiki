@@ -4,10 +4,10 @@ Software Deployment zijn alle activiteiten die een software systeem beschikbaar 
 Er zijn meerdere deploment apps om te gebruiken bij bijvoorbeeld het deployen van een app. Bij studenten heb ik een paar apps voorbij zien komen. 2 hiervan zijn Heroku en DigitalOcean. Om te kijken welke software ik liever gebruik om mijn app te deployen ga ik deze 2 apps vergelijken.
 |  | Heroku | DigitalOcean |
 | -------- | -------- | -------- |
-| laaS*/PaaS* | laaS en PaaS | PaaS |
-| Manageablity | Focussen op beide applicatie developmet en backend | Veel vrijheid |
+| laaS*/PaaS* | PaaS | laaS en PaaS |
+| Manageablity | Veel vrijheid | Focussen op beide applicatie developmet en backend |
 | Kosten | Gratis(voor nu) | Kost een beetje |
-| Server Controle | Zelf managen met handleidingen | Managed |
+| Server Controle | Managed | Zelf managen met handleidinge |
 
 **laaS** - cloud-based service
 
